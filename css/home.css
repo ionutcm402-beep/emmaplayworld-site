@@ -213,3 +213,5 @@ body.pg-bubbles .feat{background:linear-gradient(180deg,#fff,#eef7ff)}
 .art.square{max-width:480px;justify-self:center;width:100%}.art.square img{aspect-ratio:1/1}
 
 @media(max-width:560px){.fr-tag{padding:5px 12px 6px;font-size:16px;margin-top:-12px}.fr-pic{box-shadow:0 0 0 3px #fff,0 0 0 6px color-mix(in srgb,var(--nc2) 70%,#fff),0 18px 30px -18px color-mix(in srgb,var(--nc) 70%,#3a1c8a)}}
+
+.foot .trader{flex-basis:100%;margin:0;font-size:12px;line-height:1.5}.foot .trader a{display:inline;min-height:0}
